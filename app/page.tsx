@@ -222,6 +222,18 @@ function StartScreen({ meta, existing, onStart, onResume }: {
           <p className="text-[var(--color-ink-soft)] text-lg">{meta.subtitle}</p>
         </div>
 
+        {/* Classroom mode entry points */}
+        <div className="flex gap-3 justify-center mb-6">
+          <a href="/room"
+            className="px-4 py-2 rounded-md text-sm font-medium border border-[var(--color-sage)] text-[var(--color-sage)] hover:bg-[var(--color-sage)] hover:text-white transition-colors">
+            Join classroom session
+          </a>
+          <a href="/tutor"
+            className="px-4 py-2 rounded-md text-sm font-medium border border-[var(--color-clay)] text-[var(--color-clay)] hover:bg-[var(--color-clay)] hover:text-white transition-colors">
+            Tutor dashboard
+          </a>
+        </div>
+
         {existing && !confirmRestart && (
           <div className="mb-5 p-5 rounded-lg border border-[var(--color-sage)] bg-[var(--color-paper-card)]">
             <p className="text-sm font-semibold mb-1">Continue where you left off?</p>
